@@ -14,6 +14,6 @@ Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Modern web arayüzleri geli
 
 ### Öne Çıkan Projelerim
 
-* **[VoiceAI]** — Yapay zeka destekli müzik pazaryeri web uygulaması arayüzü ve prototipi (`Next.js`, `Tailwind CSS`).
+* **[VoiceAI]**(https://github.com/SENIN_KULLANICI_ADIN/voiceai) — Yapay zeka destekli müzik pazaryeri web uygulaması arayüzü ve prototipi (`Next.js`, `Tailwind CSS`).
 
 ---

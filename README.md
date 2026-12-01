@@ -1,4 +1,4 @@
-### Merhaba, ben Berfin 👋
+### Merhaba, ben Berfin 
 
 Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Modern web arayüzleri geliştirme, algoritma tasarımı ve görüntü işleme alanlarında projeler üretiyorum.
 

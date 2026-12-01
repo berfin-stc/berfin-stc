@@ -15,5 +15,6 @@ Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Modern web arayüzleri geli
 ### Öne Çıkan Projelerim
 
 * **[VoiceAI]**(https://github.com/berfin-stc/voiceai) — Yapay zeka destekli müzik pazaryeri web uygulaması arayüzü ve prototipi (`Next.js`, `Tailwind CSS`).
+* * **[BookProject](https://github.com/berfin-stc/BookProject)** — Kitap başlığı ve özetinden tür tahmini yapan, etkileşimli eğitim ve değerlendirme ekranlarına sahip Flask + PyTorch (TF-IDF & MLP) uygulaması (`Python`, `Flask`, `PyTorch`).
 
 ---

@@ -9,7 +9,6 @@ Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Modern web arayüzleri geli
 * **Frontend & Web:** JavaScript, TypeScript, Next.js, HTML5, CSS3, Tailwind CSS
 * **Programlama & Algoritmalar:** C++, Python
 * **Görüntü İşleme & Yapay Zeka:** OpenCV, PyTorch
-* **Araçlar:** Git, GitHub, VS Code
 
 ---
 

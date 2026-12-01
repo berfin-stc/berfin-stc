@@ -1,16 +1,20 @@
-## Hi there 👋
+### Merhaba, ben Berfin 👋
 
-<!--
-**berfin-stc/berfin-stc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Modern web arayüzleri geliştirme, algoritma tasarımı ve görüntü işleme alanlarında projeler üretiyorum.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Odak Alanlarım & Teknolojiler
+
+* **Frontend & Web:** JavaScript, TypeScript, Next.js, HTML5, CSS3, Tailwind CSS
+* **Programlama & Algoritmalar:** C++, Python
+* **Görüntü İşleme & Yapay Zeka:** OpenCV, PyTorch
+* **Araçlar:** Git, GitHub, VS Code
+
+---
+
+### Öne Çıkan Projelerim
+
+* **[VoiceAI]** — Yapay zeka destekli müzik pazaryeri web uygulaması arayüzü ve prototipi (`Next.js`, `Tailwind CSS`).
+
+---
